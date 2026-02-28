@@ -1,1 +1,3 @@
 Hello, this is my first file.
+Hello, this is my second file
+a small change was made to our file index.txt
